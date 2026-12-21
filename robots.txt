@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elsaeed-steel.github.io/sitemap.xml
+Sitemap: https://elsaeed-steel.netlify.app/sitemap.xml
