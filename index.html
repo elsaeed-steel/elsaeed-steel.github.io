@@ -274,6 +274,14 @@ footer.site a{color:var(--gold-2); text-decoration:none}
   .hero figure img{max-height:560px; object-fit:cover}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.gov-list li a{color:inherit; text-decoration:none; border-bottom:1px dotted rgba(200,162,74,.55)}
+.gov-list li a:hover{color:var(--gold-2)}
+header.site .govnav{border-top:1px solid rgba(200,162,74,.18)}
+header.site .govnav .wrap{display:flex; gap:16px; overflow-x:auto; padding:7px 0; scrollbar-width:none}
+header.site .govnav .wrap::-webkit-scrollbar{display:none}
+header.site .govnav a{color:var(--gold-2); text-decoration:none; font-size:.82rem; font-weight:700; white-space:nowrap}
+header.site .govnav a:hover,header.site .govnav a:focus{color:#fff}
 </style>
 </head>
 <body>
@@ -289,6 +297,26 @@ footer.site a{color:var(--gold-2); text-decoration:none}
     </a>
     <a class="cta-mini" href="tel:+201015738370">اتصل بنا: 01015738370</a>
   </div>
+  <nav class="govnav" aria-label="صفحات المحافظات">
+    <div class="wrap">
+      <a href="/cairo.html">القاهرة</a>
+      <a href="/giza.html">الجيزة</a>
+      <a href="/6-october.html">6 أكتوبر</a>
+      <a href="/qalyubia.html">القليوبية</a>
+      <a href="/sharqia.html">الشرقية</a>
+      <a href="/dakahlia.html">الدقهلية</a>
+      <a href="/gharbia.html">الغربية</a>
+      <a href="/monufia.html">المنوفية</a>
+      <a href="/kafr-elsheikh.html">كفر الشيخ</a>
+      <a href="/beheira.html">البحيرة</a>
+      <a href="/alexandria.html">الإسكندرية</a>
+      <a href="/north-coast.html">الساحل الشمالي</a>
+      <a href="/fayoum.html">الفيوم</a>
+      <a href="/beni-suef.html">بني سويف</a>
+      <a href="/minya.html">المنيا</a>
+      <a href="/assiut.html">أسيوط</a>
+    </div>
+  </nav>
 </header>
 
 <main id="top">
@@ -579,13 +607,35 @@ footer.site a{color:var(--gold-2); text-decoration:none}
       <p>اختار محافظتك، وابعتلنا صورة المكان على واتساب ونقولك السعر على طول.</p>
     </div>
     <ul class="gov-list">
-      <li>القاهرة</li><li>الجيزة</li><li>القليوبية</li><li>الإسكندرية</li>
-      <li>الغربية (طنطا)</li><li>الدقهلية (المنصورة)</li><li>الشرقية</li><li>المنوفية</li>
-      <li>البحيرة</li><li>كفر الشيخ</li><li>دمياط</li><li>بورسعيد</li>
-      <li>الإسماعيلية</li><li>السويس</li><li>الفيوم</li><li>بني سويف</li>
-      <li>المنيا</li><li>أسيوط</li><li>سوهاج</li><li>قنا</li>
-      <li>الأقصر</li><li>أسوان</li><li>البحر الأحمر</li><li>مطروح</li>
-      <li>الوادي الجديد</li><li>شمال سيناء</li><li>جنوب سيناء</li>
+      <li><a href="/cairo.html">القاهرة</a></li>
+      <li><a href="/giza.html">الجيزة</a></li>
+      <li><a href="/6-october.html">6 أكتوبر</a></li>
+      <li><a href="/qalyubia.html">القليوبية</a></li>
+      <li><a href="/alexandria.html">الإسكندرية</a></li>
+      <li><a href="/north-coast.html">الساحل الشمالي</a></li>
+      <li><a href="/gharbia.html">الغربية (طنطا)</a></li>
+      <li><a href="/dakahlia.html">الدقهلية (المنصورة)</a></li>
+      <li><a href="/sharqia.html">الشرقية</a></li>
+      <li><a href="/monufia.html">المنوفية</a></li>
+      <li><a href="/beheira.html">البحيرة</a></li>
+      <li><a href="/kafr-elsheikh.html">كفر الشيخ</a></li>
+      <li>دمياط</li>
+      <li>بورسعيد</li>
+      <li>الإسماعيلية</li>
+      <li>السويس</li>
+      <li><a href="/fayoum.html">الفيوم</a></li>
+      <li><a href="/beni-suef.html">بني سويف</a></li>
+      <li><a href="/minya.html">المنيا</a></li>
+      <li><a href="/assiut.html">أسيوط</a></li>
+      <li>سوهاج</li>
+      <li>قنا</li>
+      <li>الأقصر</li>
+      <li>أسوان</li>
+      <li>البحر الأحمر</li>
+      <li>مطروح</li>
+      <li>الوادي الجديد</li>
+      <li>شمال سيناء</li>
+      <li>جنوب سيناء</li>
     </ul>
     <p class="gov-note">
       المحافظات اللي بنشتغل فيها أكتر: القاهرة الكبرى والجيزة والقليوبية والإسكندرية والغربية والدقهلية والشرقية والمنوفية،
@@ -650,34 +700,6 @@ footer.site a{color:var(--gold-2); text-decoration:none}
         <p>ابعت صورة السلم أو البلكونة أو المكان على واتساب على 01015738370 أو 01287849901، وقول لنا المحافظة ونوع الشغل، ونبعتلك السعر والموعد.</p>
       </details>
     </div>
-  </div>
-</section>
-
-<section class="sec" id="govs">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">المحافظات</span>
-      <h2>بنشتغل في المحافظات دي</h2>
-      <p>لكل محافظة صفحة فيها مناطقها ومراكزها، وشغلنا فيها. اختار محافظتك.</p>
-    </div>
-    <ul class="gov-list">
-        <li><a href="/cairo.html">القاهرة</a></li>
-        <li><a href="/giza.html">الجيزة</a></li>
-        <li><a href="/6-october.html">6 أكتوبر</a></li>
-        <li><a href="/qalyubia.html">القليوبية</a></li>
-        <li><a href="/sharqia.html">الشرقية</a></li>
-        <li><a href="/dakahlia.html">الدقهلية</a></li>
-        <li><a href="/gharbia.html">الغربية</a></li>
-        <li><a href="/monufia.html">المنوفية</a></li>
-        <li><a href="/kafr-elsheikh.html">كفر الشيخ</a></li>
-        <li><a href="/beheira.html">البحيرة</a></li>
-        <li><a href="/alexandria.html">الإسكندرية</a></li>
-        <li><a href="/north-coast.html">الساحل الشمالي</a></li>
-        <li><a href="/fayoum.html">الفيوم</a></li>
-        <li><a href="/beni-suef.html">بني سويف</a></li>
-        <li><a href="/minya.html">المنيا</a></li>
-        <li><a href="/assiut.html">أسيوط</a></li>
-    </ul>
   </div>
 </section>
 
