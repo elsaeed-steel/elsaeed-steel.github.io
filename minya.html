@@ -172,6 +172,16 @@ header.site{
 .gal figure{margin:0; border-radius:14px; overflow:hidden; border:1px solid rgba(200,162,74,.35); background:#111}
 .gal img{width:100%; height:100%; object-fit:cover}
 .gal figure img{display:block; aspect-ratio:4/5; object-fit:cover}
+.gal figure{display:flex; flex-direction:column}
+.gal figure img{aspect-ratio:auto; height:auto; object-fit:fill}
+.gal figure.more{display:none}
+.gal input.more-toggle{display:none}
+.gal .more-btn{grid-column:1/-1; justify-self:center; margin:6px auto 2px; cursor:pointer; display:inline-block}
+.gal input.more-toggle:checked ~ figure.more{display:flex}
+.gal input.more-toggle:checked ~ .more-btn{display:none}
+.epoxy-shots.one{grid-template-columns:1fr}
+.epoxy-shots.one figure{max-width:520px; margin:0 auto}
+
 .gal figcaption{font-size:.82rem; color:#cfc7b6; padding:9px 13px; background:#121214}
 
 /* truck */
@@ -329,7 +339,61 @@ footer.site a{color:var(--gold-2); text-decoration:none}
     </figure>
   </div>
 </section>
-
+<section class="sec truck">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">عربيتنا</span>
+      <h2>بنوصل المنيا بخامات كاملة</h2>
+      <p>الخامات بتيجي مع الفريق في نفس يوم التركيب.</p>
+    </div>
+    <div class="truck-grid">
+      <figure>
+        <picture>
+          <source type="image/webp" srcset="/img/truck-820.webp">
+          <img src="/img/truck-820.jpg" width="820" height="418" loading="lazy" decoding="async" alt="عربية السعيد ستيل محملة بمواسير استانلس ستيل SUS 304 قدام البيت">
+        </picture>
+        <figcaption>عربية السعيد ستيل — مواسير SUS 304 والأعمدة توصل لحد باب البيت</figcaption>
+      </figure>
+      <div class="truck-txt">
+        <ul>
+          <li>بتشوف المواسير والأختام.</li>
+          <li>الفريق والعدد مع بعض.</li>
+          <li>أي تعديل بيتعمل في اليوم.</li>
+        </ul>
+        <div class="btnrow">
+          <a class="btn btn-gold" href="https://wa.me/201015738370">ابعت صورة المكان على واتساب</a>
+          <a class="btn btn-ghost" href="tel:+201287849901">كلمنا: 01287849901</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec epoxy">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">طريقة التثبيت</span>
+      <h2>تزريع في الخرسانة</h2>
+      <p>خرم ببنطة كوباية، ماسورة فيه، وإيبوكسي بيقفل. مفيش لحام ظاهر.</p>
+    </div>
+    <div class="epoxy-shots one">
+      <figure>
+        <img src="/img/epoxy-1.jpg" width="760" height="1323" loading="lazy" decoding="async" alt="قاعدة ماسورة استانلس ستيل بتتثبت بالإيبوكسي جوه خرم متزرع في أرضية جرانيت">
+        <figcaption>القاعدة في الإيبوكسي جوه الخرم — إيد الصنايعي بتضبط القاعدة</figcaption>
+      </figure>
+    </div>
+    <div class="epoxy-txt">
+      <ul>
+        <li>الخرم بيتفتح ببنطة كوباية في الرخام أو الجرانيت، من غير ما تتشقق الأرضية.</li>
+        <li>الماسورة بتنزل في الخرم، والإيبوكسي بيتحط حواليها، فالقاعدة بتثبت في الأرض نفسها.</li>
+        <li>مفيش قواعد حديد ملحومة ولا أطراف بارزة، وده اللي بيمنع الصدأ من أول نقطة في الشغل.</li>
+      </ul>
+      <div class="btnrow">
+        <a class="btn btn-gold" href="https://wa.me/201015738370">ابعت صورة المكان على واتساب</a>
+        <a class="btn btn-ghost" href="tel:+201287849901">كلمنا: 01287849901</a>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="sec intro">
   <div class="wrap">
     <div class="sec-head">
@@ -340,7 +404,6 @@ footer.site a{color:var(--gold-2); text-decoration:none}
     <p>المسافة بتتحكم في اليوم، فبنعمل زيارة واحدة: قياس وتأكيد وتركيب في نفس اليوم، والخامات بتيجي مع الفريق.</p>
   </div>
 </section>
-
 <section class="sec">
   <div class="wrap">
     <div class="sec-head">
@@ -369,72 +432,6 @@ footer.site a{color:var(--gold-2); text-decoration:none}
         <h3>دفع بعد التركيب</h3>
         <p>بتشوف الشغل وبعدها تحاسب.</p>
       </article>
-    </div>
-  </div>
-</section>
-<section class="sec truck">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">عربيتنا</span>
-      <h2>بنوصل المنيا بخامات كاملة</h2>
-      <p>الخامات بتيجي مع الفريق في نفس يوم التركيب.</p>
-    </div>
-    <div class="truck-grid">
-      <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/truck-820.webp">
-          <img src="/img/truck-820.jpg" width="820" height="418" loading="lazy" decoding="async" alt="عربية السعيد ستيل محملة بمواسير استانلس ستيل SUS 304 قدام البيت">
-        </picture>
-        <figcaption>عربية السعيد ستيل — مواسير SUS 304 والأعمدة بتوصل لحد باب البيت</figcaption>
-      </figure>
-      <div class="truck-txt">
-        <ul>
-          <li>بتشوف المواسير والأختام.</li>
-          <li>الفريق والعدد مع بعض.</li>
-          <li>أي تعديل بيتعمل في اليوم.</li>
-        </ul>
-        <div class="btnrow">
-          <a class="btn btn-gold" href="https://wa.me/201015738370">ابعت صورة المكان على واتساب</a>
-          <a class="btn btn-ghost" href="tel:+201287849901">كلمنا: 01287849901</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec epoxy">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">طريقة التثبيت</span>
-      <h2>تزريع في الخرسانة</h2>
-      <p>خرم ببنطة كوباية، ماسورة فيه، وإيبوكسي بيقفل. مفيش لحام ظاهر.</p>
-    </div>
-    <div class="epoxy-shots">
-      <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/epoxy-1-520.webp">
-          <img src="/img/epoxy-1-520.jpg" width="520" height="905" loading="lazy" decoding="async" alt="قاعدة ماسورة استانلس ستيل بتتثبت بالإيبوكسي جوه خرم متزرع في أرضية جرانيت">
-        </picture>
-        <figcaption>القاعدة في الإيبوكسي جوه الخرم — إيد الصنايعي بترص القاعدة</figcaption>
-      </figure>
-      <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/epoxy-2-520.webp">
-          <img src="/img/epoxy-2-520.jpg" width="520" height="693" loading="lazy" decoding="async" alt="قاعدة عمود استانلس ستيل مثبتة على أرضية جرانيت ومسمار التثبيت ظاهر في القاعدة">
-        </picture>
-        <figcaption>القاعدة بعد التثبيت على الجرانيت — مسمار التثبيت في القاعدة</figcaption>
-      </figure>
-    </div>
-    <div class="epoxy-txt">
-      <ul>
-        <li>الخرم بيتفتح ببنطة كوباية في الرخام أو الجرانيت، من غير ما تتشقق الأرضية.</li>
-        <li>الماسورة بتنزل في الخرم، والإيبوكسي بيتحط حواليها، فالقاعدة بتثبت في الأرض نفسها.</li>
-        <li>مفيش قواعد حديد ملحومة ولا أطراف بارزة، وده اللي بيمنع الصدأ من أول نقطة في الشغل.</li>
-      </ul>
-      <div class="btnrow">
-        <a class="btn btn-gold" href="https://wa.me/201015738370">ابعت صورة المكان على واتساب</a>
-        <a class="btn btn-ghost" href="tel:+201287849901">كلمنا: 01287849901</a>
-      </div>
     </div>
   </div>
 </section>
@@ -473,9 +470,22 @@ footer.site a{color:var(--gold-2); text-decoration:none}
     </div>
   </div>
 </section>
-
-
-
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">طريقة الشغل</span>
+      <h2>من أول الاتصال لحد ما تدفع</h2>
+      <p>خمس خطوات واضحة، من غير مفاجآت في النص.</p>
+    </div>
+    <ol class="steps">
+      <li><b>١. صورة أو معاينة</b><span>تبعت صورة السلم أو البلكونة على واتساب، أو بنيجي نعاين ونرفع المقاسات.</span></li>
+      <li><b>٢. عرض سعر واضح</b><span>بنحدد الخامات والشكل والسعر قبل أي شغل، من غير إضافات بعدين.</span></li>
+      <li><b>٣. الخامات على العربية</b><span>المواسير والأعمدة بتوصل بيتك على العربية، وتشوفها وتشوف الأختام قبل التركيب.</span></li>
+      <li><b>٤. تزريع وتركيب في نفس اليوم</b><span>بنطة الكوباية بتحفر، والعمود بينزل في الحفرة، وإيبوكسي حواليه، وبعدها التركيب والتلميع.</span></li>
+      <li><b>٥. تسليم ودفع بعد التركيب</b><span>بتعاين الشغل على راحتك، ولو تمام بتدفع. الدفع بعد التركيب.</span></li>
+    </ol>
+  </div>
+</section>
 <section class="sec gallery">
   <div class="wrap">
     <div class="sec-head">
@@ -485,51 +495,94 @@ footer.site a{color:var(--gold-2); text-decoration:none}
     </div>
     <div class="gal">
       <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/gal-1-460.webp">
-          <img src="/img/gal-1-460.jpg" width="460" height="864" loading="lazy" decoding="async" alt="سلم رخام أبيض وأسود بدرجتين وأعمدة استانلس ستيل بإكسسوار ذهبي">
-        </picture>
-        
+        <img src="/img/photo-01.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم جرانيت تيرازو بأعمدة استانلس ستيل وكرات ذهبية">
+        <figcaption>سلم جرانيت — كرات ذهبية</figcaption>
       </figure>
       <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/gal-2-460.webp">
-          <img src="/img/gal-2-460.jpg" width="460" height="614" loading="lazy" decoding="async" alt="درابزين سلم رخام منحني بأعمدة استانلس ستيل وزخارف ذهبية">
-        </picture>
-        
+        <img src="/img/photo-02.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين استانلس ستيل بكرات ذهبية على أرضية جرانيت رمادي">
+        <figcaption>أرضية جرانيت — كرات ذهبية</figcaption>
       </figure>
       <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/gal-9-460.webp">
-          <img src="/img/gal-9-460.jpg" width="460" height="613" loading="lazy" decoding="async" alt="هاندريل استانلس ستيل على سلم مدخل جرانيت قدام باب خشب">
-        </picture>
-        
+        <img src="/img/photo-03.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم رخام بيج بعمود حلزوني استانلس ستيل وكرة ذهبية">
+        <figcaption>رخام بيج — عمود حلزوني</figcaption>
       </figure>
       <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/gal-11-460.webp">
-          <img src="/img/gal-11-460.jpg" width="460" height="748" loading="lazy" decoding="async" alt="درابزين بلكونة استانلس ستيل على سور متدرج">
-        </picture>
-        
+        <img src="/img/photo-04.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين بلكونة خارجية منحنية استانلس ستيل على سور خرساني">
+        <figcaption>بلكونة خارجية — سور منحني</figcaption>
       </figure>
       <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/gal-13-460.webp">
-          <img src="/img/gal-13-460.jpg" width="460" height="593" loading="lazy" decoding="async" alt="درابزين استانلس ستيل على حمام سباحة في فيلا">
-        </picture>
-        
+        <img src="/img/photo-05.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="هاندريل استانلس ستيل بكرات ذهبية على سلم بحيطة بيضاء">
+        <figcaption>سلم — كرات ذهبية</figcaption>
       </figure>
       <figure>
-        <picture>
-          <source type="image/webp" srcset="/img/gal-14-460.webp">
-          <img src="/img/gal-14-460.jpg" width="460" height="604" loading="lazy" decoding="async" alt="درابزين استانلس ستيل على رامب مدخل مول تجاري">
-        </picture>
-        
+        <img src="/img/photo-06.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم جرانيت أحمر بعمود استانلس ستيل وكرات كروم">
+        <figcaption>جرانيت أحمر — كرات كروم</figcaption>
+      </figure>
+      <figure>
+        <img src="/img/photo-07.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم بمواسير استانلس ستيل رأسية على درج جرانيت أحمر وأبيض">
+        <figcaption>درج جرانيت — مواسير رأسية</figcaption>
+      </figure>
+      <figure>
+        <img src="/img/photo-08.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم جرانيت بعمود كرات استانلس وذهبية متبادلة">
+        <figcaption>سلم — كرات ذهبية واستانلس</figcaption>
+      </figure>
+      <input type="checkbox" id="more-work" class="more-toggle" aria-label="شاهد باقي الشغل">
+      <label for="more-work" class="btn btn-gold more-btn">شاهد باقي الشغل (13)</label>
+      <figure class="more">
+        <img src="/img/photo-09.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين بلكونة استانلس ستيل على سور جرانيت بإطلالة على الشارع">
+        <figcaption>بلكونة — سور جرانيت</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-10.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم رخام بيج بعمود كرات استانلس ستيل بجوار جدارية شجرة">
+        <figcaption>سلم رخام — عمود كرات</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-11.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين بلكونة منحني استانلس ستيل بزخارف ذهبية على حيطة رخام">
+        <figcaption>بلكونة منحنية — زخارف ذهبية</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-12.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم رخام أسود بزخارف ذهبية ومواسير استانلس ستيل">
+        <figcaption>سلم رخام أسود — زخارف ذهبية</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-13.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="هاندريل استانلس ستيل على سلم عمارة بحيطة بيج">
+        <figcaption>سلم عمارة — هاندريل استانلس ساده</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-14.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين استانلس ستيل على حيطة جرانيت بكرات ذهبية وإضاءة على حيطة رخام">
+        <figcaption>درابزين على حيطة جرانيت — كرات ذهبية</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-15.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم جرانيت رمادي بعمود حلزوني استانلس ستيل وكرات ذهبية">
+        <figcaption>سلم جرانيت رمادي — عمود حلزوني</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-16.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم رخام أبيض وأسود بزخارف ذهبية وعمود كرة ذهبية">
+        <figcaption>سلم رخام أبيض وأسود — زخارف ذهبية</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-17.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم رخام أبيض بعمود حلزوني استانلس ستيل وكرات ذهبية وزخارف">
+        <figcaption>سلم رخام أبيض — عمود حلزوني وكرات ذهبية</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-18.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم داخلي استانلس ستيل بمواسير رأسية على درج رخام بيج">
+        <figcaption>سلم داخلي — مواسير رأسية</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-19.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم جرانيت أسود بمواسير رأسية استانلس ستيل وكرة كروم">
+        <figcaption>سلم جرانيت أسود — كرة كروم</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-20.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين مدخل محل استانلس ستيل بكرات ذهبية وزخارف على درج جرانيت">
+        <figcaption>مدخل محل — كرات ذهبية</figcaption>
+      </figure>
+      <figure class="more">
+        <img src="/img/photo-21.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="درابزين سلم جرانيت بعمود حلزوني استانلس ستيل ولوح زخارف ذهبية">
+        <figcaption>جرانيت — عمود حلزوني وزخارف</figcaption>
       </figure>
     </div>
   </div>
 </section>
-
 <section class="sec" id="local">
   <div class="wrap">
     <div class="sec-head">
@@ -541,7 +594,6 @@ footer.site a{color:var(--gold-2); text-decoration:none}
     <p data-local-p3>في المنيا أكتر طلب على عمارات المنيا وملوي ومداخل المحلات. المسافة طويلة فبنعمل الزيارة مرة واحدة: قياس وتأكيد وتركيب في نفس اليوم.</p>
   </div>
 </section>
-
 <section class="sec">
   <div class="wrap">
     <div class="sec-head">
@@ -587,7 +639,6 @@ footer.site a{color:var(--gold-2); text-decoration:none}
     </div>
   </div>
 </section>
-
 <section class="sec contact" id="contact">
   <div class="wrap">
     <div class="sec-head">
