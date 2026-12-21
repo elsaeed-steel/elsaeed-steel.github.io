@@ -17,7 +17,7 @@ jobs:
           set -e
           BASE=https://elsaeed-steel.netlify.app
           mkdir -p img
-          for f in index.html cairo.html robots.txt sitemap.xml; do
+          for f in index.html cairo.html work.html robots.txt sitemap.xml; do
             curl -fsSL "$BASE/$f" -o "$f"
           done
           for p in $(grep -ohE '/img/[A-Za-z0-9._%-]+' index.html cairo.html | sort -u); do
